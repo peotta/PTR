@@ -235,15 +235,22 @@ Os laboratórios práticos estão organizados de acordo com a progressão temát
 
 ## 12. Uso de Inteligência Artificial
 
-Em conformidade com a Política de Integridade Acadêmica e Uso Responsável da Inteligência Artificial da Faculdade de Tecnologia (FT/UnB), aprovada pelo Conselho da FT em 30/09/2026, estabelecem-se as seguintes diretrizes:
+Em conformidade com a Política de Integridade Acadêmica e Uso Responsável da Inteligência Artificial da Faculdade de Tecnologia (FT/UnB), aprovada pelo Conselho da FT em 30/09/2026, e com a Resolução CNE/CP nº 1/2026, estabelecem-se as seguintes diretrizes:
 
 ### 12.1 Declaração Docente
 Declara-se que este material didático foi elaborado com apoio de ferramentas de inteligência artificial generativa (Claude, ChatGPT e Gemini), sob estrita supervisão, revisão técnica e responsabilidade do professor responsável.
 
 ### 12.2 Diretrizes para os Estudantes
 - **Regime Geral da Disciplina:** O uso de ferramentas de IA generativa é **permitido** como instrumento de apoio ao aprendizado em todas as atividades laboratoriais (pesquisa conceitual de RFCs, esclarecimento de sintaxe de comandos, interpretação de saídas e suporte à redação técnica dos relatórios).
+- **Declaração de Uso de IA Generativa:** quando houver influência relevante da IA sobre o conteúdo, a metodologia, a programação, a análise, a interpretação, os resultados ou as conclusões de uma entrega, o estudante deve incluir a Declaração de Uso de IA Generativa no relatório.
+- **Atividades com Restrição ou Vedação:** nenhuma atividade laboratorial possui restrição ou vedação específica.
+- **Provas e Avaliações Individuais:** o uso de IA é **vedado**, salvo indicação expressa no enunciado.
 - **Responsabilidade Acadêmica:** O estudante é o único responsável pela exatidão técnica, autoria e originalidade de suas entregas. Todas as configurações práticas, comandos executados e capturas de telas e comandos devem ser obrigatoriamente produzidos pelo estudante.
 - **Condutas Vedadas:**
   - Fabricar, adulterar ou simular saídas de comandos, capturas de telas e comandos ou evidências de laboratório;
   - Apresentar análises e conclusões elaboradas com o uso de IA sem reflexão, revisão ou contribuição intelectual própria;
   - Inserir dados sensíveis, credenciais de acesso ou informações confidenciais em plataformas públicas de IA.
+
+### 12.3 Garantias Institucionais
+- **Sem perfilização e monitoramento:** não são utilizados reconhecimento de emoções, *proctoring* ou perfilização de estudantes (Resolução CNE/CP nº 1/2026, art. 41).
+- **Resolução completa:** Diretrizes para a Utilização da Inteligência Artificial – IA na Educação Brasileira, em todos os níveis, etapas e modalidades de ensino. [acesse a resolução](https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf)
