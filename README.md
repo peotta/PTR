@@ -136,7 +136,13 @@ A avaliação da disciplina será baseada em:
 - Execução correta dos laboratórios;
 - Qualidade dos registros e respostas apresentadas;
 - Participação e envolvimento durante as atividades;
-- Cumprimento dos prazos estabelecidos.
+- Cumprimento dos prazos estabelecidos (regras na seção seguinte).
+
+### Prazos de entrega dos relatórios
+
+- **Entrega pelo Microsoft Teams** até as 23h59 do dia da aula seguinte.
+- **Atraso:** desconto de 10% por dia, até 50%, por no máximo 7 dias. Depois disso, nota zero. **Não será aceito trabalho após 7 dias de atraso.**
+- **Nenhum relatório é aceito após 12/07/2027.**
 
 Os critérios específicos de cada experimento serão informados no respectivo roteiro.
 
