@@ -106,9 +106,9 @@ flowchart LR
     CLIENT --- WAF
     WAF --- WEB
 
-    classDef host fill:#fef3c7,stroke:#d97706,color:#111827,stroke-width:1.5px;
-    classDef waf fill:#dbeafe,stroke:#1d4ed8,color:#111827,stroke-width:2px;
-    classDef web fill:#dcfce7,stroke:#16a34a,color:#111827,stroke-width:1.5px;
+    classDef host fill:#fdf3e7,stroke:#a8500a,color:#0c2340,stroke-width:1.5px;
+    classDef waf fill:#e8eff7,stroke:#003366,color:#0c2340,stroke-width:2px;
+    classDef web fill:#e6f2eb,stroke:#006633,color:#0c2340,stroke-width:1.5px;
 
     class CLIENT host;
     class WAF waf;

@@ -68,11 +68,11 @@ Protocolos de roteamento tradicionais foram concebidos para comunicação **unic
 
 ```mermaid
 flowchart LR
-    classDef source fill:#bbdefb,stroke:#1565c0,stroke-width:2,color:#111;
-    classDef router fill:#ffe0b2,stroke:#ef6c00,stroke-width:2,color:#111;
-    classDef switch fill:#c8e6c9,stroke:#2e7d32,stroke-width:2,color:#111;
-    classDef host fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2,color:#111;
-    classDef note fill:#f5f5f5,stroke:#616161,stroke-dasharray: 5 5,color:#111;
+    classDef source fill:#e3f1f4,stroke:#0b6e80,stroke-width:2,color:#0c2340;
+    classDef router fill:#e8eff7,stroke:#003366,stroke-width:2,color:#0c2340;
+    classDef switch fill:#e6f2eb,stroke:#006633,stroke-width:2,color:#0c2340;
+    classDef host fill:#fdf3e7,stroke:#a8500a,stroke-width:2,color:#0c2340;
+    classDef note fill:#f5f8fc,stroke:#4a5d78,stroke-dasharray: 5 5,color:#0c2340;
 
     SRC["🎥 Host Origem<br/>Envia para 239.1.1.1"]:::source
     R1["📡 R1<br/>PIM-DM habilitado"]:::router

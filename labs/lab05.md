@@ -181,9 +181,9 @@ flowchart LR
   %% =========================
   %% Cores dos equipamentos
   %% =========================
-  classDef router fill:#dbeafe,stroke:#1d4ed8,color:#111827,stroke-width:2px;
-  classDef switch fill:#dcfce7,stroke:#16a34a,color:#111827,stroke-width:2px;
-  classDef host fill:#fef3c7,stroke:#d97706,color:#111827,stroke-width:1.5px;
+  classDef router fill:#e8eff7,stroke:#003366,color:#0c2340,stroke-width:2px;
+  classDef switch fill:#e6f2eb,stroke:#006633,color:#0c2340,stroke-width:2px;
+  classDef host fill:#fdf3e7,stroke:#a8500a,color:#0c2340,stroke-width:1.5px;
 
   class RJR,SPR,BHR router;
   class SWRJ10,SWRJ20,SWSP30,SWSP40,SWBH50,SWBH60 switch;
@@ -192,9 +192,9 @@ flowchart LR
   %% =========================
   %% Blocos dos estados
   %% =========================
-  style RJ fill:transparent,stroke:#1d4ed8,stroke-width:2px,stroke-dasharray:5 5
-  style SP fill:transparent,stroke:#16a34a,stroke-width:2px,stroke-dasharray:5 5
-  style BH fill:transparent,stroke:#d97706,stroke-width:2px,stroke-dasharray:5 5
+  style RJ fill:transparent,stroke:#003366,stroke-width:2px,stroke-dasharray:5 5
+  style SP fill:transparent,stroke:#006633,stroke-width:2px,stroke-dasharray:5 5
+  style BH fill:transparent,stroke:#a8500a,stroke-width:2px,stroke-dasharray:5 5
 ```
 
 ### 3.2 Plano de endereçamento

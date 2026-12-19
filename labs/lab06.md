@@ -241,13 +241,13 @@ flowchart LR
     ISP1 --- N4 --- ISP3
     ISP2 --- N5 --- ISP3
 
-    classDef empresa fill:#dbeafe,stroke:#1d4ed8,color:#111827,stroke-width:2px;
-    classDef isp1 fill:#dcfce7,stroke:#16a34a,color:#111827,stroke-width:2px;
-    classDef isp2 fill:#fef3c7,stroke:#d97706,color:#111827,stroke-width:2px;
-    classDef isp3 fill:#fee2e2,stroke:#dc2626,color:#111827,stroke-width:2px;
-    classDef prefixo fill:#f3f4f6,stroke:#6b7280,color:#111827,stroke-width:1.5px;
-    classDef lan fill:#e0f2fe,stroke:#0284c7,color:#111827,stroke-width:1.5px;
-    classDef enlace fill:#ffffff,stroke:#6b7280,color:#111827,stroke-width:1px;
+    classDef empresa fill:#e8eff7,stroke:#003366,color:#0c2340,stroke-width:2px;
+    classDef isp1 fill:#e6f2eb,stroke:#006633,color:#0c2340,stroke-width:2px;
+    classDef isp2 fill:#fdf3e7,stroke:#a8500a,color:#0c2340,stroke-width:2px;
+    classDef isp3 fill:#fdecec,stroke:#b91c1c,color:#0c2340,stroke-width:2px;
+    classDef prefixo fill:#f5f8fc,stroke:#4a5d78,color:#0c2340,stroke-width:1.5px;
+    classDef lan fill:#e3f1f4,stroke:#0b6e80,color:#0c2340,stroke-width:1.5px;
+    classDef enlace fill:#ffffff,stroke:#4a5d78,color:#0c2340,stroke-width:1px;
 
     class R1,SW1 empresa;
     class ISP1 isp1;
@@ -257,10 +257,10 @@ flowchart LR
     class LAN1 lan;
     class N1,N2,N3,N4,N5 enlace;
 
-    style AS1000 fill:transparent,stroke:#1d4ed8,stroke-width:2px,stroke-dasharray: 8 6
-    style AS100 fill:transparent,stroke:#16a34a,stroke-width:2px,stroke-dasharray: 8 6
-    style AS200 fill:transparent,stroke:#d97706,stroke-width:2px,stroke-dasharray: 8 6
-    style AS300 fill:transparent,stroke:#dc2626,stroke-width:2px,stroke-dasharray: 8 6
+    style AS1000 fill:transparent,stroke:#003366,stroke-width:2px,stroke-dasharray: 8 6
+    style AS100 fill:transparent,stroke:#006633,stroke-width:2px,stroke-dasharray: 8 6
+    style AS200 fill:transparent,stroke:#a8500a,stroke-width:2px,stroke-dasharray: 8 6
+    style AS300 fill:transparent,stroke:#b91c1c,stroke-width:2px,stroke-dasharray: 8 6
 ```
 
 ### 3.2 Informações fornecidas pelo cenário

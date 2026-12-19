@@ -99,8 +99,8 @@ flowchart LR
     HOST1 --- FW
     FW --- HOST2
 
-    classDef host fill:#fef3c7,stroke:#d97706,color:#111827,stroke-width:1.5px;
-    classDef fw fill:#dbeafe,stroke:#1d4ed8,color:#111827,stroke-width:2px;
+    classDef host fill:#fdf3e7,stroke:#a8500a,color:#0c2340,stroke-width:1.5px;
+    classDef fw fill:#e8eff7,stroke:#003366,color:#0c2340,stroke-width:2px;
 
     class HOST1,HOST2 host;
     class FW fw;
